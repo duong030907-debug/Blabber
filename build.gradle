@@ -76,9 +76,12 @@ dependencies {
 
 	modIncludeImplementation(libs.cca.base)
 	modIncludeImplementation(libs.cca.entity)
+	// Keep the CCA scoreboard API present for mods whose generic CCA entrypoints
+	// implement ScoreboardComponentInitializer. CCA scans those entrypoints while
+	// initializing entity components, even when Blabber itself does not use scoreboards.
+	modIncludeImplementation(libs.cca.scoreboard)
 	modIncludeImplementation(libs.permissionsApi)
 	modLocalImplementation(libs.rei.api)
-	compileOnly(sourceSets.reiDummy.output)
     modCompileOnly(libs.emi)
 	modCompileOnly(libs.jei)
 
