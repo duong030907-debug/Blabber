@@ -32,6 +32,7 @@ dependencies {
     include "me.lucko:fabric-permissions-api:${fpa_version}"
     include "org.ladysnake.cardinal-components-api:cardinal-components-base:${cca_version}"
     include "org.ladysnake.cardinal-components-api:cardinal-components-entity:${cca_version}"
+    include "org.ladysnake.cardinal-components-api:cardinal-components-scoreboard:${cca_version}"
 }
 ```
 
