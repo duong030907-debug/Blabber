@@ -81,7 +81,6 @@ dependencies {
 	modImplementation(libs.cca.scoreboard)
 	modIncludeImplementation(libs.cca.entity)
 	// Make CCA entity available to the Fabric Loader in the GameTest development runtime.
-	modImplementation(libs.cca.entity)
 	// CCA entity initialization can load generic component entrypoints that implement
 	// ScoreboardComponentInitializer. Bundle the scoreboard module to prevent a missing
 	// interface when Connector loads CCA's entity entrypoint.
