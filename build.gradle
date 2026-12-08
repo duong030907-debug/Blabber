@@ -75,6 +75,10 @@ dependencies {
 	modImplementation "net.fabricmc.fabric-api:fabric-api:${project.fabric_version}"
 
 	modIncludeImplementation(libs.cca.base)
+	// Keep CCA modules on the development/GameTest runtime classpath as well as bundling them in the standalone jar.
+	modImplementation(libs.cca.base)
+	modImplementation(libs.cca.entity)
+	modImplementation(libs.cca.scoreboard)
 	modIncludeImplementation(libs.cca.entity)
 	// Make CCA entity available to the Fabric Loader in the GameTest development runtime.
 	modImplementation(libs.cca.entity)
