@@ -76,6 +76,10 @@ dependencies {
 
 	modIncludeImplementation(libs.cca.base)
 	modIncludeImplementation(libs.cca.entity)
+	// CCA entity initialization can load generic component entrypoints that implement
+	// ScoreboardComponentInitializer. Bundle the scoreboard module to prevent a missing
+	// interface when Connector loads CCA's entity entrypoint.
+	modIncludeImplementation(libs.cca.scoreboard)
 	modIncludeImplementation(libs.permissionsApi)
 	modLocalImplementation(libs.rei.api)
 	compileOnly(sourceSets.reiDummy.output)
